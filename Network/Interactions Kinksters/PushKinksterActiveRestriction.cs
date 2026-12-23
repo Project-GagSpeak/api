@@ -11,7 +11,7 @@ namespace GagspeakAPI.Network;
 /// <param name="Target"> The Kinkster that the update is for. </param>
 /// <param name="Type"> The type of update that was made. </param>
 [MessagePackObject(keyAsPropertyName: true)]
-public record PushKinksterActiveRestriction(UserData Target, DataUpdateType Type) : UserDto(Target), IPadlockable
+public record PushKinksterActiveRestriction(UserData Target, DataUpdateType Type) : UserDto(Target)
 {
     public int Layer { get; init; } = -1;
     public Guid RestrictionId { get; init; } = Guid.Empty;

@@ -26,7 +26,7 @@ public record CharaActiveGags
 }
 
 [MessagePackObject(keyAsPropertyName: true)]
-public record ActiveGagSlot : IPadlockableRestriction, IRestrictionValidator
+public record ActiveGagSlot : IPadlockable
 {
     public GagType GagItem { get; set; } = GagType.None;
     public string Enabler { get; set; } = string.Empty;
@@ -68,7 +68,7 @@ public record CharaActiveRestrictions
 }
 
 [MessagePackObject(keyAsPropertyName: true)]
-public record ActiveRestriction : IPadlockableRestriction, IRestrictionValidator
+public record ActiveRestriction : IPadlockable
 {
     public Guid Identifier { get; set; } = Guid.Empty;
     public string Enabler { get; set; } = string.Empty;
